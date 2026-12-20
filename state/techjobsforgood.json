@@ -1,10 +1,4 @@
 {
-  "38127": {
-    "employer": "ParentsTogether Foundation",
-    "meta": "Director of Audience Growth/Product ParentsTogether Foundation Remote (US) - $145K - $165K Product Education Public Infrastructure Our mission is to provide the news families need. We cover the latest research, policies, and trends affecting kids and families, so busy parents have the information they need to help their families thrive. Posted 4 weeks ago",
-    "title": "Director of Audience Growth/Product",
-    "url": "https://techjobsforgood.com/jobs/38127/?ref=homepage"
-  },
   "38229": {
     "employer": "Environmental Defense Fund",
     "meta": "Director, Data & Integration Services Environmental Defense Fund Remote (US) - $152K - $162K Data + Analytics Environment Climate Change Clean Energy Environmental Defense Fund is a leading international nonprofit organization representing more than 2.5 million members. Since 1967, we have linked science, economics and law to create innovative, equitable and cost-effective solutions to society's most urgent environmental problems. Posted 4 weeks ago",
@@ -13,7 +7,7 @@
   },
   "38371": {
     "employer": "TRAILS",
-    "meta": "Demand Generation & Growth Marketing Manager TRAILS Remote (US) - $54K - $60K Digital Marketing Education Health & Well-Being Founded at the University of Michigan Medical School, TRAILS (Transforming Research into Action to Improve the Lives of Students) is among the most innovative and rapidly growing school-based mental health solutions in the country. Posted 2 weeks ago",
+    "meta": "Demand Generation & Growth Marketing Manager TRAILS Remote (US) - $54K - $60K Digital Marketing Education Health & Well-Being Founded at the University of Michigan Medical School, TRAILS (Transforming Research into Action to Improve the Lives of Students) is among the most innovative and rapidly growing school-based mental health solutions in the country. Posted 3 weeks ago",
     "title": "Demand Generation & Growth Marketing Manager",
     "url": "https://techjobsforgood.com/jobs/38371/?ref=homepage"
   },
@@ -41,6 +35,12 @@
     "title": "Policy Analytics Lead",
     "url": "https://techjobsforgood.com/jobs/38411/?ref=homepage"
   },
+  "38412": {
+    "employer": "Recidiviz",
+    "meta": "Senior Product Marketing Manager Recidiviz New York, NY/Oakland, CA/Remote (US) - $107K - $123K Digital Marketing Human Rights & Equality Recidiviz is a non-profit technology company based in San Francisco, CA. We build common, open source technical infrastructure to help the criminal justice system end mass incarceration and focus on ongoing iteration towards better outcomes (both for the public and the individuals in the system). Posted 2 weeks ago",
+    "title": "Senior Product Marketing Manager",
+    "url": "https://techjobsforgood.com/jobs/38412/?ref=homepage"
+  },
   "38531": {
     "employer": "Stratiform Digital",
     "meta": "Full Stack Engineer Stratiform Digital Remote (US) - $135K - $160K Software Engineering Health & Well-Being Economic\n                                        Development Partners & Advocates Federal consulting firm specializing in full stack development, cloud, and DevSecOps. Posted 2 weeks ago",
@@ -55,7 +55,7 @@
   },
   "38536": {
     "employer": "Trust for Public Land",
-    "meta": "Salesforce Developer Trust for Public Land Remote (US) - $100K - $110K Software Engineering Environment Our organization is a national nonprofit that works to connect everyone to the benefits and joys of the outdoors. Posted 1 week ago",
+    "meta": "Salesforce Developer Trust for Public Land Remote (US) - $100K - $110K Software Engineering Environment Our organization is a national nonprofit that works to connect everyone to the benefits and joys of the outdoors. Posted 2 weeks ago",
     "title": "Salesforce Developer",
     "url": "https://techjobsforgood.com/jobs/38536/?ref=homepage"
   },
@@ -109,73 +109,73 @@
   },
   "38653": {
     "employer": "National Association of State Workforce Agencies",
-    "meta": "Senior Manager, Product Strategy - Digital & AI Transformation National Association of State Workforce Agencies Remote (US) - $180K - $200K Product Economic\n                                        Development NASWA is the national organization representing all 50 state workforce agencies. We provide policy expertise, share promising state practices, and promote state innovation and leadership in workforce development. Posted 4 days ago | Application deadline: December 31, 2026",
+    "meta": "Senior Manager, Product Strategy - Digital & AI Transformation National Association of State Workforce Agencies Remote (US) - $180K - $200K Product Economic\n                                        Development NASWA is the national organization representing all 50 state workforce agencies. We provide policy expertise, share promising state practices, and promote state innovation and leadership in workforce development. Posted 5 days ago | Application deadline: December 31, 2026",
     "title": "Senior Manager, Product Strategy - Digital & AI Transformation",
     "url": "https://techjobsforgood.com/jobs/38653/?ref=homepage"
   },
   "38654": {
     "employer": "New Jersey Innovation Authority",
-    "meta": "Lead DevSecOps Engineer (InnovateNJ) New Jersey Innovation Authority Remote (US) - $170K Software Engineering Public Service & Civic Engagement Public Infrastructure Partners & Advocates We improve the lives of New Jerseyans by solving public problems differently. Our team leverages cross-functional talent, a human-centered approach, data, policy, process, and technology to design and deploy more effective and efficient government services. Posted 4 days ago",
+    "meta": "Lead DevSecOps Engineer (InnovateNJ) New Jersey Innovation Authority Remote (US) - $170K Software Engineering Public Service & Civic Engagement Public Infrastructure Partners & Advocates We improve the lives of New Jerseyans by solving public problems differently. Our team leverages cross-functional talent, a human-centered approach, data, policy, process, and technology to design and deploy more effective and efficient government services. Posted 5 days ago",
     "title": "Lead DevSecOps Engineer (InnovateNJ)",
     "url": "https://techjobsforgood.com/jobs/38654/?ref=homepage"
   },
   "38655": {
     "employer": "New Jersey Innovation Authority",
-    "meta": "Senior Full-Stack Engineer (InnovateNJ) New Jersey Innovation Authority Remote (US) - $144K Software Engineering Public Service & Civic Engagement Public Infrastructure Partners & Advocates We improve the lives of New Jerseyans by solving public problems differently. Our team leverages cross-functional talent, a human-centered approach, data, policy, process, and technology to design and deploy more effective and efficient government services. Posted 4 days ago",
+    "meta": "Senior Full-Stack Engineer (InnovateNJ) New Jersey Innovation Authority Remote (US) - $144K Software Engineering Public Service & Civic Engagement Public Infrastructure Partners & Advocates We improve the lives of New Jerseyans by solving public problems differently. Our team leverages cross-functional talent, a human-centered approach, data, policy, process, and technology to design and deploy more effective and efficient government services. Posted 5 days ago",
     "title": "Senior Full-Stack Engineer (InnovateNJ)",
     "url": "https://techjobsforgood.com/jobs/38655/?ref=homepage"
   },
   "38656": {
     "employer": "National Association of State Workforce Agencies",
-    "meta": "Senior Manager, Engineering & Technology - Digital & AI Transformation National Association of State Workforce Agencies Remote (US) - $200K - $220K Software Engineering Economic\n                                        Development NASWA is the national organization representing all 50 state workforce agencies. We provide policy expertise, share promising state practices, and promote state innovation and leadership in workforce development. Posted 4 days ago | Application deadline: December 31, 2026",
+    "meta": "Senior Manager, Engineering & Technology - Digital & AI Transformation National Association of State Workforce Agencies Remote (US) - $200K - $220K Software Engineering Economic\n                                        Development NASWA is the national organization representing all 50 state workforce agencies. We provide policy expertise, share promising state practices, and promote state innovation and leadership in workforce development. Posted 5 days ago | Application deadline: December 31, 2026",
     "title": "Senior Manager, Engineering & Technology - Digital & AI Transformation",
     "url": "https://techjobsforgood.com/jobs/38656/?ref=homepage"
   },
   "38726": {
     "employer": "iNaturalist",
-    "meta": "Staff Mobile Engineer iNaturalist Remote (US) - $160K Software Engineering Environment Education iNaturalist\u2019s mission is to connect people to nature and advance biodiversity science and conservation. Millions of people using iNaturalist together create the most complete record of biodiversity in history. Posted 4 days ago",
+    "meta": "Staff Mobile Engineer iNaturalist Remote (US) - $160K Software Engineering Environment Education iNaturalist\u2019s mission is to connect people to nature and advance biodiversity science and conservation. Millions of people using iNaturalist together create the most complete record of biodiversity in history. Posted 5 days ago",
     "title": "Staff Mobile Engineer",
     "url": "https://techjobsforgood.com/jobs/38726/?ref=homepage"
   },
   "38737": {
     "employer": "Zocdoc",
-    "meta": "Staff Software Engineer, Marketplace Acquisition Zocdoc Remote (US) - $180K - $265K Software Engineering Health & Well-Being We created Zocdoc to solve patient problems, beginning with online appointment-booking \u2013 and we haven\u2019t stopped building since. With Zocdoc, you can see doctors\u2019 open appointment times and book instantly online, make informed choices with verified reviews, and stay on top of important checkups with tailored reminders. Posted 2 days ago",
+    "meta": "Staff Software Engineer, Marketplace Acquisition Zocdoc Remote (US) - $180K - $265K Software Engineering Health & Well-Being We created Zocdoc to solve patient problems, beginning with online appointment-booking \u2013 and we haven\u2019t stopped building since. With Zocdoc, you can see doctors\u2019 open appointment times and book instantly online, make informed choices with verified reviews, and stay on top of important checkups with tailored reminders. Posted 3 days ago",
     "title": "Staff Software Engineer, Marketplace Acquisition",
     "url": "https://techjobsforgood.com/jobs/38737/?ref=homepage"
   },
-  "38739": {
-    "employer": "Zocdoc",
-    "meta": "Staff Site Reliability Engineer Zocdoc Remote (US) - $210K - $270K Information Technology Health & Well-Being We created Zocdoc to solve patient problems, beginning with online appointment-booking \u2013 and we haven\u2019t stopped building since. With Zocdoc, you can see doctors\u2019 open appointment times and book instantly online, make informed choices with verified reviews, and stay on top of important checkups with tailored reminders. Posted 2 days ago",
-    "title": "Staff Site Reliability Engineer",
-    "url": "https://techjobsforgood.com/jobs/38739/?ref=homepage"
-  },
   "38763": {
     "employer": "eQual Public Benefit Corp.",
-    "meta": "Full Stack Software & Data Engineer eQual Public Benefit Corp. Remote (US) - $95K - $125K Software Engineering Public Service & Civic Engagement We provide software and data services that help grassroots orgs qualify for-the-people state ballot measures. Posted 2 days ago",
+    "meta": "Full Stack Software & Data Engineer eQual Public Benefit Corp. Remote (US) - $95K - $125K Software Engineering Public Service & Civic Engagement We provide software and data services that help grassroots orgs qualify for-the-people state ballot measures. Posted 3 days ago",
     "title": "Full Stack Software & Data Engineer",
     "url": "https://techjobsforgood.com/jobs/38763/?ref=homepage"
   },
   "38764": {
     "employer": "Friends From The City",
-    "meta": "Senior Software Engineer (Backend, .NET) - W-2 Hourly, 12-Month Project Friends From The City Remote (US) - $68 Per Hour Software Engineering Partners & Advocates Public Infrastructure Public Service & Civic Engagement We\u2019re a fully remote design and software engineering firm that believes modern technology and the government shouldn't be mutually exclusive. We're here to push the boundaries of civic tech innovation through meaningful work.\u200b Posted 1 day ago",
+    "meta": "Senior Software Engineer (Backend, .NET) - W-2 Hourly, 12-Month Project Friends From The City Remote (US) - $68 Per Hour Software Engineering Partners & Advocates Public Infrastructure Public Service & Civic Engagement We\u2019re a fully remote design and software engineering firm that believes modern technology and the government shouldn't be mutually exclusive. We're here to push the boundaries of civic tech innovation through meaningful work.\u200b Posted 2 days ago",
     "title": "Senior Software Engineer (Backend, .NET) - W-2 Hourly, 12-Month Project",
     "url": "https://techjobsforgood.com/jobs/38764/?ref=homepage"
   },
   "38765": {
     "employer": "The Workers Lab",
-    "meta": "Product Management Consultant (Contract) The Workers Lab Remote (US) - $50 - $55 Per Hour Product Health & Well-Being Human Rights & Equality Economic\n                                        Development The Workers Lab was founded in 2014 on a simple idea: the people closest to the problems facing today's workforce are best positioned to solve them.  Today, The Workers Lab integrates technology and participatory research in pursuit of a world where workers are safe, healthy, secure, and have power. Posted 1 day ago",
+    "meta": "Product Management Consultant (Contract) The Workers Lab Remote (US) - $50 - $55 Per Hour Product Health & Well-Being Human Rights & Equality Economic\n                                        Development The Workers Lab was founded in 2014 on a simple idea: the people closest to the problems facing today's workforce are best positioned to solve them.  Today, The Workers Lab integrates technology and participatory research in pursuit of a world where workers are safe, healthy, secure, and have power. Posted 2 days ago",
     "title": "Product Management Consultant (Contract)",
     "url": "https://techjobsforgood.com/jobs/38765/?ref=homepage"
   },
   "38804": {
     "employer": "Education Analytics",
-    "meta": "Senior Software Engineer Education Analytics Remote - $100K - $130K Software Engineering Education Partners & Advocates As a mission-driven non-profit, we use data and analytics to improve outcomes for students and the education system. Education Analytics conducts research and develops rigorous analytics that support actionable solutions and drive continuous improvement that leads to success for all students. Posted 16 hours ago",
+    "meta": "Senior Software Engineer Education Analytics Remote - $100K - $130K Software Engineering Education Partners & Advocates As a mission-driven non-profit, we use data and analytics to improve outcomes for students and the education system. Education Analytics conducts research and develops rigorous analytics that support actionable solutions and drive continuous improvement that leads to success for all students. Posted 1 day ago",
     "title": "Senior Software Engineer",
     "url": "https://techjobsforgood.com/jobs/38804/?ref=homepage"
   },
+  "38806": {
+    "employer": "Harmony Labs",
+    "meta": "Senior Product Manager Harmony Labs Remote (US) - $120K - $150K Product Partners & Advocates We're on a mission to understand how media influence works at scale and to experiment with using media to support an open, resilient democratic society. Posted 1 day ago",
+    "title": "Senior Product Manager",
+    "url": "https://techjobsforgood.com/jobs/38806/?ref=homepage"
+  },
   "38807": {
     "employer": "Harmony Labs",
-    "meta": "Senior Software Engineer Harmony Labs Remote (US) - $125K - $144K Software Engineering Partners & Advocates We're on a mission to understand how media influence works at scale and to experiment with using media to support an open, resilient democratic society. Posted 13 hours ago",
+    "meta": "Senior Software Engineer Harmony Labs Remote (US) - $125K - $144K Software Engineering Partners & Advocates We're on a mission to understand how media influence works at scale and to experiment with using media to support an open, resilient democratic society. Posted 1 day ago",
     "title": "Senior Software Engineer",
     "url": "https://techjobsforgood.com/jobs/38807/?ref=homepage"
   }
